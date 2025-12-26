@@ -1,0 +1,96 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>MultidimensionalProject1</Database>
+    <Server>MAKS</Server>
+    <ConnectionString>Data Source=MAKS;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>sIFasVKnNirCwbHuKNYMqHT0KD0=26.12.2025 19:38:0626.12.2025 19:38:06</TimeStamp>
+        <ID>
+          <String>АВТОМАТИЗАЦИЯ СКЛАДА</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>366+WIeMkGvTzQxiUUDVnc/gn3o=26.12.2025 19:43:5126.12.2025 19:38:47</TimeStamp>
+        <ID>
+          <String>АВТОМАТИЗАЦИЯ СКЛАДА</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>rhZSqHcRjjDLYpVOj1Ue7xe6XfE=26.12.2025 19:43:5126.12.2025 19:43:51</TimeStamp>
+        <ID>
+          <String>Товар</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>1SY4eDyaQBoz9OTkc1HRI93+ZtI=26.12.2025 19:43:5126.12.2025 19:43:51</TimeStamp>
+        <ID>
+          <String>Сотрудник</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>zvEqeQliqy6YWbGFyHNbY/CFbqc=26.12.2025 19:43:5126.12.2025 19:43:51</TimeStamp>
+        <ID>
+          <String>Склад</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>gDeDXW0598n3YM9m0X9p2dvoI5c=26.12.2025 19:43:5126.12.2025 19:43:51</TimeStamp>
+        <ID>
+          <String>Контрагент</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>jHjRnHLKTLUVSpf7F7QnlKuZsxw=26.12.2025 19:48:3126.12.2025 19:48:31</TimeStamp>
+        <ID>
+          <String>Заказ</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>1Rd2RMCutgXPJAQ+89Ay70rlkqM=26.12.2025 19:56:3326.12.2025 19:56:33</TimeStamp>
+        <ID>
+          <String>Товар 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>Gw26YGFGvdmZF5+dFi07aC/banA=26.12.2025 19:56:3326.12.2025 19:56:336ZI/o4f8D29JYcJtgbf7twnYnSI=26.12.2025 19:56:3326.12.2025 19:56:33</TimeStamp>
+        <ID>
+          <String>АВТОМАТИЗАЦИЯ СКЛАДА</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>o91yq7HV8uqQetOHciyy3GzLxbY=26.12.2025 19:23:2026.12.2025 19:23:19</TimeStamp>
+      <ID>
+        <String>MultidimensionalProject1</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-12-26T14:56:41.593333Z</LastDeployed>
+</DeploymentSnapshot>
